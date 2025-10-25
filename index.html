@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Home Page -->
+        <div id="home-page" class="page active">
+            <header>
+                <h1>E-Learning Platform</h1>
+                <p>Expand your knowledge with our courses</p>
+            </header>
+            
+            <main>
+                <div class="courses-grid" id="courses-container">
+                    <!-- Courses will be dynamically loaded here -->
+                </div>
+            </main>
+        </div>
+
+        <!-- Course Detail Page -->
+        <div id="course-detail-page" class="page">
+            <header>
+                <button id="back-btn" class="back-button">← Back to Courses</button>
+                <h1 id="course-title">Course Title</h1>
+                <p id="course-description">Course Description</p>
+            </header>
+            
+            <main>
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <span id="progress-text">0% Complete</span>
+                </div>
+                
+                <div class="lessons-container">
+                    <h2>Lessons</h2>
+                    <div id="lessons-list">
+                        <!-- Lessons will be dynamically loaded here -->
+                    </div>
+                </div>
+                
+                <div class="course-actions">
+                    <button id="mark-complete-btn" class="complete-button">Mark Course as Complete</button>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
